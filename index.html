@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <div class="device">
+    <div class="inner-box" id="innerBox">
+
+      <!-- Static particles -->
+      <div class="particle-layer" id="particleLayer"></div>
+
+      <div class="pages">
+
+        <!-- Page 1 -->
+        <section class="page active" id="page-1">
+          <div class="card">
+            <h1 id="typingText"></h1>
+            <p class="sub"></p>
+          </div>
+          <div class="click-btn" onclick="goTo(2)">Click Me</div>
+        </section>
+
+        <!-- Page 2 -->
+        <section class="page" id="page-2">
+          <div class="card">
+            <div class="letter">
+              <p contenteditable="true" class="editable">
+                Happiestttttt birthdayyyyy twin 🐵
+I wish you stay healthy, beautiful and smart.
+And get everything you want🤗🎀
+I hope you get all the happiness and your study and any other thing doesn't affect your mood.
+And i hope ki aap 
+Time se soye
+Time se khana khana
+Time se uthe 
+Ache se padhai kare 
+Enough water piye 
+Bahar ka kam khaye 
+Apka tabiyat theek rahe 
+Or apko shinchan dekhne milta rhe 
+Or brush karke soye aap 
+Or kya 🤔
+Yeh sab bolne ka jarurat nahi aap karta he hai fir bhi.
+Baas yahi enjoy your day and or apna dhyan rakhe.
+I can't give u gift now par fir kabhi i wish. And you get bhot sara gifts.
+              </p>
+            </div>
+          </div>
+          <div class="click-btn" onclick="goTo(3)">Click Me</div>
+        </section>
+
+        <!-- Page 3 -->
+        <section class="page" id="page-3">
+          <div class="card">
+            <div class="img-slot">
+      <img src="https://iili.io/f0x1DgI.jpg" alt="Momos" class="slot-img">
+    </div>
+    <div class="img-slot">
+      <img src="https://iili.io/f0x1mJt.jpg" alt="Chocolate" class="slot-img">
+    </div>
+    <p class="sub"> A lil gift from leon💫</p>
+          </div>
+          <div class="click-btn" onclick="goTo(4)">Click Me</div>
+        </section>
+
+        <!-- Page 4 -->
+        <section class="page" id="page-4">
+          <div class="card">
+            <p class="sub">            
+                 
+            </p>
+            <div class="cake">
+              <div class="frosting"></div>
+              <div class="base"></div>
+              <div class="candle" onclick="blowCandle()">
+                <div class="flame" id="flame"></div>
+              </div>
+            </div>
+          </div>
+          <h2>Click the candle</h2>
+          <div class="click-btn" id="afterBlowBtn" style="display:none" onclick="goTo(5)">Click Me</div>
+        </section>
+
+        <!-- Page 5 -->
+        <section class="page" id="page-5">
+          <div class="card">
+  <div class="flower-slot">
+      <img src="https://iili.io/f0x1t0N.jpg" alt="flower" class="slot-img">
+    <p class="sub">For you 🤌</p>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
