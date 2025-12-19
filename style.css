@@ -95,7 +95,6 @@ body {
 .img-slot {
   width: 200px;
   height: 120px;
-  border: 2px dashed #aaa;
   margin: 8px;
   display: flex;
   align-items: center;
@@ -152,7 +151,6 @@ body {
 .flower-slot {
   width: 220px;
   height: 220px;
-  border: 2px dashed #aaa;
 }
 
 
@@ -184,3 +182,4 @@ body {
 @keyframes blink {
   50% { opacity: 0; }
 }
+
